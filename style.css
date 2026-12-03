@@ -1,0 +1,448 @@
+
+/* ===== CONFIGURAÇÕES GERAIS ===== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8f9fd;
+  color: #46556b;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+h1, h2, h3, .logo {
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  color: #0b1830;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+strong {
+  color: #0b1830;
+}
+
+a {
+  color: #0b1830;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+section {
+  padding: 30px 0;
+}
+
+.container {
+  max-width: 1010px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* ELEMENTOS DO COMPUTADOR ESCONDIDOS NO CELULAR */
+
+.computador {
+  display: none;
+}
+
+/* ===== CABEÇALHO ===== */
+
+header {
+  background-color: #fff;
+  border-bottom: 1px solid #e5e9f0;
+}
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.logo {
+  font-size: 19px;
+  font-weight: 800;
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+header .destaque {
+  color: #004ac6;
+}
+
+/* ===== SOBRE ===== */
+
+.sobre {
+  text-align: center;
+}
+
+/* FOTO DE PERFIL REDONDA */
+
+.avatar {
+  display: block;
+  width: 110px;
+  height: 110px;
+  margin: 20px auto;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 30%;
+  border: 3px solid #fff;
+  box-shadow: 0 4px 16px rgba(11, 24, 48, 0.12);
+}
+
+.subtitulo {
+  color: #004ac6;
+  font-weight: 600;
+}
+
+.texto {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.rotulo {
+  margin-bottom: 10px;
+  color: #7b889c;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.habilidades {
+  margin-top: 30px;
+}
+
+.habilidades ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.habilidades li {
+  padding: 5px 16px;
+  border-radius: 20px;
+  background-color: #eff3fc;
+  color: #0b1830;
+  font-size: 13px;
+}
+
+/* ===== BOTÕES ===== */
+
+.botao {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: #004ac6;
+  color: #fff;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.botao.claro {
+  background-color: #e3edff;
+  color: #0b1830;
+}
+
+/* ===== PROJETOS ===== */
+
+.chamada {
+  color: #004ac6;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.cards {
+  display: grid;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+  margin-bottom: 8px;
+}
+
+.categoria {
+  margin-bottom: 8px;
+  color: #7b889c;
+  font-size: 12px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0;
+}
+
+.tags li {
+  padding: 2px 8px;
+  border-radius: 5px;
+  background-color: #eff3fc;
+  font-size: 12px;
+}
+
+.tags.computador {
+  display: none;
+}
+
+.codigo {
+  display: block;
+  padding-top: 10px;
+  border-top: 1px solid #e5e9f0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ===== CONTATO ===== */
+
+.atalhos {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.atalhos a {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #e5e9f0;
+  border-radius: 12px;
+  background-color: #fff;
+  font-weight: 600;
+  text-align: center;
+}
+
+.redes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+label {
+  margin-bottom: 5px;
+  color: #0b1830;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+input, textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px 15px;
+  border: 1px solid #e5e9f0;
+  border-radius: 10px;
+  background-color: #f8f9fd;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+/* ===== RODAPÉ ===== */
+
+footer {
+  padding: 30px 0 90px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.menu-baixo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  padding: 15px 0;
+  border-top: 1px solid #e5e9f0;
+  background-color: #fff;
+  font-size: 13px;
+}
+
+/* ===== COMPUTADOR E TELAS MAIORES ===== */
+
+@media (min-width: 800px) {
+
+  body {
+    font-size: 16px;
+  }
+
+  .celular {
+    display: none;
+  }
+
+  h1.computador,
+  h3.computador,
+  p.computador,
+  label.computador {
+    display: block;
+  }
+
+  a.computador {
+    display: inline;
+  }
+
+  input.computador {
+    display: block;
+  }
+
+  .botoes.computador {
+    display: flex;
+    gap: 16px;
+    margin-top: 25px;
+  }
+
+  .dados.computador {
+    display: block;
+    margin-top: 20px;
+  }
+
+  ul.tags.computador {
+    display: flex;
+  }
+
+  header .destaque {
+    padding: 4px 18px;
+    border-radius: 20px;
+    background-color: #e3edff;
+    color: #0b1830;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  h2 {
+    font-size: 38px;
+  }
+
+  section {
+    padding: 50px 0;
+  }
+
+  /* ÁREA SOBRE */
+
+  .sobre {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 250px;
+    gap: 50px;
+    align-items: center;
+    padding-top: 90px;
+    text-align: left;
+  }
+
+  .apresentacao {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .avatar {
+    grid-column: 2;
+    grid-row: 1;
+    width: 250px;
+    height: 250px;
+    margin: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .habilidades {
+    grid-column: 1 / 3;
+    padding-top: 40px;
+    border-top: 1px solid #e5e9f0;
+  }
+
+  .habilidades ul {
+    justify-content: flex-start;
+  }
+
+  /* PROJETOS */
+
+  .intro {
+    max-width: 620px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 40px;
+  }
+
+  .card {
+    padding: 28px;
+  }
+
+  .codigo {
+    border: none;
+  }
+
+  /* CONTATO */
+
+  .contato {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+
+  form {
+    margin-top: 0;
+    padding: 28px;
+  }
+
+  form .botao {
+    align-self: flex-start;
+  }
+
+  /* RODAPÉ */
+
+  footer {
+    padding: 60px 0 40px;
+    font-size: 14px;
+  }
+
+  .rodape {
+    display: flex;
+    justify-content: space-between;
+  }
+}
